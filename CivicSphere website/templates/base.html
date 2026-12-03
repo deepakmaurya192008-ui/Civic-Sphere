@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CivicSphere | Every question. A clearer direction.{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="{{ url_for('home') }}" class="brand">
+                <span class="brand-mark" aria-hidden="true">CS</span>
+                <span class="brand-text">
+                    <span class="brand-name">CivicSphere</span>
+                    <span class="brand-tagline">Every question. A clearer direction.</span>
+                </span>
+            </a>
+
+            <nav aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="{{ url_for('home') }}" class="nav-link active">Home</a></li>
+                    <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer with Useful Links, Contact Info, and Disclaimer -->
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand footer-logo">
+                        <span class="brand-mark" aria-hidden="true">CS</span>
+                        <span class="brand-name">CivicSphere</span>
+                    </div>
+                    <p class="footer-tagline">Every question. A clearer direction.</p>
+                    <p class="footer-desc">
+                        An Indian citizen-awareness portal designed to simplify government certificate
+                        processes through general eligibility overviews, sample document guides, and step-by-step direction.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="{{ url_for('home') }}">Home</a></li>
+                        <li><a href="#certificates">Popular Certificates</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#why-civicsphere">Why CivicSphere</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Certificate Guides</h3>
+                    <ul>
+                        <li><a href="#certificates">Income Certificate</a></li>
+                        <li><a href="#certificates">Caste Certificate</a></li>
+                        <li><a href="#certificates">Domicile Certificate</a></li>
+                        <li><a href="#certificates">Non-Creamy Layer Certificate</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact &amp; Support</h3>
+                    <ul class="contact-list">
+                        <li><strong>Project:</strong> IT Nirman Lab</li>
+                        <li><strong>Email:</strong> help@civicsphere.example</li>
+                        <li><strong>Focus:</strong> Citizen Awareness &amp; Empowerment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-disclaimer">
+                <p>
+                    <strong>Disclaimer:</strong> CivicSphere is an informational and educational guidance portal
+                    created to help citizens understand certificate requirements and application workflows. It is not
+                    affiliated with any government authority. Always verify final rules, fees, and forms on official
+                    State or Central Government e-District portals before applying.
+                </p>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 CivicSphere. Built with HTML, CSS, Python &amp; Flask.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

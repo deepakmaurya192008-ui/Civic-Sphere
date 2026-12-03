@@ -1,0 +1,273 @@
+{% extends "base.html" %}
+
+{% block title %}CivicSphere — Government Services, Made Simple.{% endblock %}
+
+{% block content %}
+<!-- 1. Hero Section & Search Bar -->
+<section class="hero">
+    <div class="container hero-inner">
+        <div class="hero-badge">Indian Government Certificate Guidance Portal</div>
+        <h1>Government Services, Made Simple.</h1>
+        <p class="hero-tagline">Every question. A clearer direction.</p>
+        <p class="hero-description">
+            CivicSphere helps citizens understand essential Indian government certificates with confidence.
+            Find general eligibility overviews, commonly requested document examples, and step-by-step
+            application guidance in one simple, easy-to-read place.
+        </p>
+
+        <!-- Visual Placeholder Search Form (Python/Flask search will be added in a later step) -->
+        <form class="search-box" action="#certificates" method="get" role="search" aria-label="Search certificates">
+            <label for="certificate-search" class="sr-only">Search for a certificate</label>
+            <input type="search" id="certificate-search" name="q"
+                placeholder="Search certificates (visual placeholder — Python search coming next)...">
+            <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+        <p class="search-note">
+            Visual placeholder only &mdash; live Python &amp; Flask search will be added in a later step.
+            Use the quick links below to jump to a card.
+        </p>
+
+        <div class="hero-quick-links">
+            <span>Popular searches:</span>
+            <a href="#cert-income">Income Certificate</a>
+            <a href="#cert-caste">Caste Certificate</a>
+            <a href="#cert-domicile">Domicile Certificate</a>
+            <a href="#cert-ncl">Non-Creamy Layer</a>
+        </div>
+    </div>
+</section>
+
+<!-- 2. Popular Certificate Cards -->
+<section id="certificates" class="section section-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-eyebrow">Essential Citizen Services</span>
+            <h2>Popular Government Certificates</h2>
+            <p>
+                Explore the most commonly required certificates for education, scholarships,
+                employment, and welfare schemes across India.
+            </p>
+        </div>
+
+        <p class="section-note">
+            <strong>Please Note:</strong> The details below are general guidance only. Exact eligibility
+            criteria, required documents, fees, and issuing authorities vary by state and local office.
+        </p>
+
+        <div class="card-grid card-grid-2">
+            <!-- Card 1: Income Certificate -->
+            <article id="cert-income" class="card cert-card">
+                <div class="card-top">
+                    <span class="badge">Financial Proof</span>
+                    <span class="authority">Revenue / Tehsil Office (varies by state)</span>
+                </div>
+                <h3>Income Certificate</h3>
+                <p>
+                    Generally used as proof of annual household income for educational scholarships,
+                    fee concessions, and government welfare schemes.
+                </p>
+                <ul class="card-meta">
+                    <li><strong>Sample Docs Often Requested:</strong> Identity proof, address proof, and income or
+                        salary records</li>
+                    <li><strong>Note:</strong> Exact document lists and income rules vary by state and issuing
+                        authority.</li>
+                </ul>
+                <a href="#how-it-works" class="card-link">View Application Steps &rarr;</a>
+            </article>
+
+            <!-- Card 2: Caste Certificate -->
+            <article id="cert-caste" class="card cert-card">
+                <div class="card-top">
+                    <span class="badge">Social Category</span>
+                    <span class="authority">SDM / Tehsildar (varies by state)</span>
+                </div>
+                <h3>Caste Certificate</h3>
+                <p>
+                    Generally used to verify belonging to a recognized SC, ST, or OBC community for
+                    applicable admissions, government jobs, and public schemes.
+                </p>
+                <ul class="card-meta">
+                    <li><strong>Sample Docs Often Requested:</strong> Identity proof, address proof, and family or
+                        community lineage records</li>
+                    <li><strong>Note:</strong> Accepted proofs and verification steps vary by state and issuing
+                        authority.</li>
+                </ul>
+                <a href="#how-it-works" class="card-link">View Application Steps &rarr;</a>
+            </article>
+
+            <!-- Card 3: Domicile Certificate -->
+            <article id="cert-domicile" class="card cert-card">
+                <div class="card-top">
+                    <span class="badge">Residency Proof</span>
+                    <span class="authority">State e-District / Collectorate</span>
+                </div>
+                <h3>Domicile Certificate</h3>
+                <p>
+                    Generally used to verify residence in a specific State or Union Territory for
+                    state-quota college admissions, state jobs, and local benefits.
+                </p>
+                <ul class="card-meta">
+                    <li><strong>Sample Docs Often Requested:</strong> Identity proof, birth record, and long-term
+                        residence proof</li>
+                    <li><strong>Note:</strong> Minimum residency duration and rules vary by state and issuing authority.
+                    </li>
+                </ul>
+                <a href="#how-it-works" class="card-link">View Application Steps &rarr;</a>
+            </article>
+
+            <!-- Card 4: Non-Creamy Layer Certificate -->
+            <article id="cert-ncl" class="card cert-card">
+                <div class="card-top">
+                    <span class="badge">OBC Category</span>
+                    <span class="authority">Tehsildar / District Authority</span>
+                </div>
+                <h3>Non-Creamy Layer Certificate</h3>
+                <p>
+                    Generally used by OBC applicants to confirm family income falls within prescribed
+                    limits for applicable central or state reservation benefits.
+                </p>
+                <ul class="card-meta">
+                    <li><strong>Sample Docs Often Requested:</strong> Caste proof, multi-year family income records, and
+                        self-declaration</li>
+                    <li><strong>Note:</strong> Income limits and required forms vary by state, central norms, and
+                        issuing authority.</li>
+                </ul>
+                <a href="#how-it-works" class="card-link">View Application Steps &rarr;</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- 3. How It Works Section -->
+<section id="how-it-works" class="section section-white">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-eyebrow">Simple 4-Step Process</span>
+            <h2>How It Works</h2>
+            <p>
+                Follow a structured path from discovering the right certificate to submitting
+                a complete, error-free application.
+            </p>
+        </div>
+
+        <div class="card-grid card-grid-4">
+            <div class="card step-card">
+                <div class="step-number">01</div>
+                <h3>Choose Certificate</h3>
+                <p>
+                    Select the certificate you need by searching or browsing popular categories
+                    based on your purpose.
+                </p>
+            </div>
+
+            <div class="card step-card">
+                <div class="step-number">02</div>
+                <h3>Check Eligibility</h3>
+                <p>
+                    Review general residency, income, and category criteria, and confirm the
+                    latest official rules for your state and issuing authority.
+                </p>
+            </div>
+
+            <div class="card step-card">
+                <div class="step-number">03</div>
+                <h3>Prepare Documents</h3>
+                <p>
+                    Use our sample document overview as a starting point and verify exact
+                    local office requirements before submitting.
+                </p>
+            </div>
+
+            <div class="card step-card">
+                <div class="step-number">04</div>
+                <h3>Follow Application Guidance</h3>
+                <p>
+                    Follow step-by-step instructions to apply smoothly on your State e-District or
+                    nearest CSC center.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 4. Why Choose CivicSphere Section -->
+<section id="why-civicsphere" class="section section-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-eyebrow">Citizen-First Design</span>
+            <h2>Why Choose CivicSphere</h2>
+            <p>
+                Designed to remove guesswork and empower every citizen with reliable,
+                easy-to-understand public service guidance.
+            </p>
+        </div>
+
+        <div class="card-grid card-grid-3">
+            <div class="card feature-card">
+                <div class="feature-icon" aria-hidden="true">&#128214;</div>
+                <h3>Plain-Language Clarity</h3>
+                <p>
+                    Complex legal terms and government circulars translated into clear, everyday
+                    language anyone can follow.
+                </p>
+            </div>
+
+            <div class="card feature-card">
+                <div class="feature-icon" aria-hidden="true">&#9989;</div>
+                <h3>Organized Document Overviews</h3>
+                <p>
+                    See commonly requested documents and general steps in one place, with clear
+                    reminders to verify state-specific rules before applying.
+                </p>
+            </div>
+
+            <div class="card feature-card">
+                <div class="feature-icon" aria-hidden="true">&#127760;</div>
+                <h3>Accessible &amp; Lightweight</h3>
+                <p>
+                    Built cleanly with pure HTML, CSS, and Flask so pages load fast on any device,
+                    even on slower connections.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 5. About CivicSphere Section -->
+<section id="about" class="section section-white">
+    <div class="container">
+        <div class="about-box">
+            <div class="about-content">
+                <span class="section-eyebrow">About the Project</span>
+                <h2>Technology-Enabled Citizen Awareness and Empowerment</h2>
+                <p>
+                    Many students and families struggle with scattered instructions, unclear
+                    document lists, and repeated office visits when applying for essential
+                    government certificates.
+                </p>
+                <p>
+                    <strong>CivicSphere</strong> bridges this information gap by organizing
+                    certificate requirements into a transparent, citizen-friendly guide. Developed
+                    as a first-year <strong>IT Nirman Lab</strong> project, it demonstrates how simple,
+                    accessible web technology can make public services easier to understand for everyone.
+                </p>
+            </div>
+
+            <div class="about-highlights">
+                <div class="highlight-item">
+                    <strong>Mission</strong>
+                    <span>Simplify civic processes through structured digital guidance.</span>
+                </div>
+                <div class="highlight-item">
+                    <strong>Who It Helps</strong>
+                    <span>Students, families, first-time applicants, and rural/urban citizens.</span>
+                </div>
+                <div class="highlight-item">
+                    <strong>Core Values</strong>
+                    <span>Clarity, accessibility, accuracy, and citizen empowerment.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
